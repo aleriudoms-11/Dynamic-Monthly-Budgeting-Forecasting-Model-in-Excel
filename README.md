@@ -39,7 +39,7 @@ Windows Paint (Photo Editing)
  
 
 2. We will forecast these expenses going forward using Excel’s forecasting tools. Let’s start with a “Forecast” tab:
-3. 
+
 ![Mona]( https://github.com/aleriudoms-11/Dynamic-Monthly-Budgeting-Forecasting-Model-in-Excel/blob/main/14image.png)
  
 
