@@ -173,7 +173,7 @@ And for COGS % of Revenue at 30% x Revenue, we link it to the top section for CO
 > And now we have the full dynamic P&L that automatically updates depending on the preferred / likely scenarios:
 
 ### 3 - WORST CASE
-![Mona](39image.png)
+![Mona](https://github.com/aleriudoms-11/Dynamic-Monthly-Budgeting-Forecasting-Model-in-Excel/blob/main/39image.png)
  
 
 ### 2 – BASE CASE
@@ -184,8 +184,10 @@ And for COGS % of Revenue at 30% x Revenue, we link it to the top section for CO
 ![Mona]( https://github.com/aleriudoms-11/Dynamic-Monthly-Budgeting-Forecasting-Model-in-Excel/blob/main/41image.png)
  
 
-One Bonus!
+## One Bonus!
+
 In the worst-case scenario, the company is losing money so should not pay taxes. We can fix that with an IF statement:
+
 ![Mona]( https://github.com/aleriudoms-11/Dynamic-Monthly-Budgeting-Forecasting-Model-in-Excel/blob/main/44image.png)
  
 
