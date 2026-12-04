@@ -27,6 +27,8 @@ Windows Paint (Photo Editing)
  
 
 ![Mona]( https://github.com/aleriudoms-11/Dynamic-Monthly-Budgeting-Forecasting-Model-in-Excel/blob/main/3image.png)
+
+## Grab the final Excel file here: []()
  
 
 1. Let’s get started with our first tab: “Actual Expenses”. This tab shows the actual operating expenses for each department:
