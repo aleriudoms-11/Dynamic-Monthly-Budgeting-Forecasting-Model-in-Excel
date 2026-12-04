@@ -1,7 +1,7 @@
 # Dynamic Monthly Budgeting Forecasting Model in Excel
 By combining native statistical forecasting functions with dynamic array handling and logic-driven scenario controls, this model enables real-time sensitivity analysis across best-case, base-case, and worst-case financial outcomes.
 
-![Mona](0image.png)
+![Mona]( https://github.com/aleriudoms-11/Dynamic-Monthly-Budgeting-Forecasting-Model-in-Excel/blob/main/0image.png)
 
 
 ## Overview
